@@ -1,0 +1,14 @@
+{
+  "files": [
+    [
+      "article1.txt",
+      "article2.txt"
+    ]
+  ],
+  "overall": {
+    "Boyer-Moore": 0.00029754149727523327,
+    "Knuth-Morris-Pratt": 0.0019907605019398034,
+    "Rabin-Karp": 0.00584045797586441
+  },
+  "overall_fastest": "Boyer-Moore"
+}
